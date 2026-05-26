@@ -4,6 +4,8 @@ from twisted.internet import reactor
 from handler import Handler
 from server import Server
 
+import utils.transport
+import utils.session
 ctx = zmq.Context()
 socket = ctx.socket(zmq.REP)
 socket.bind('tcp://*:6666')
